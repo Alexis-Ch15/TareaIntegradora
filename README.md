@@ -1,5 +1,7 @@
 # Tarea Integrada
 Ejercicio1
-  -1.	Control de facturación y desempeño de ventas 
+
+  -	Control de facturación y desempeño de ventas 
 Ejercicio2
+
   -Sistema de atención y control de pacientes ENUNCIADO
